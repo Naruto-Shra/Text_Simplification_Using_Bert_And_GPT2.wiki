@@ -1,17 +1,11 @@
-# 📚 Wiki Navigation  
+# 📚 Project Wiki  
 
 - [🏠 Home](./Home)  
-  - [📘 Introduction](./Introduction)   
-  - [📂 Structure](./Structure)  
-
+  - [✨ Introduction](./Introduction)  
+  - [📂 Project Structure](./Structure)  
 - [⚙️ Installation](./Installation)  
-
 - [🏗️ Model Architecture](./Model-Architecture)  
-
 - [📊 Training](./Training)  
-
 - [📝 Evaluation](./Evaluation)  
-
 - [🚀 Future Work](./Future-Work)  
-
-- [📖 References](./References)  
+- [🔗 References](./References)  
