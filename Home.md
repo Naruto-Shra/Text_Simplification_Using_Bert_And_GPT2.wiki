@@ -17,7 +17,7 @@ Applications include:
 ## 📂 Wiki Sections
 - [Introduction](./Introduction)  
 - [Installation](./Installation)  
-- [Usage](./Usage)  
+- [Structure](./Structure)  
 - [Model Architecture](./Model-Architecture)  
 - [Dataset](./Dataset)  
 - [Training](./Training)  
